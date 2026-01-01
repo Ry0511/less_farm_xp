@@ -1,0 +1,11 @@
+[project]
+name = "Less Farm XP"
+version = "1.0"
+authors = [{ name = "-Ry" }]
+description = "Linearly scales XP gain from enemies based on number of enemies killed before save-quitting"
+
+[tool.sdkmod]
+mod_type = "Standard"
+supported_games = "BL1"
+coop_support = "Unknown"
+license = { name = "GPL3", url = "https://choosealicense.com/licenses/gpl-3.0/" }
