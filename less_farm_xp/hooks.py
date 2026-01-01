@@ -53,7 +53,7 @@ def hook_block_xp_gain(
     _ret: Any,
     func: BoundFunction,
 ) -> type[Block] | None:
-    logging.info(f"XP Gain Exp={args.Exp}, Type={args.ExpType}")
+    logging.misc(f"XP Gain Exp={args.Exp}, Type={args.ExpType}")
     global xp_tick_val
     exp_type = args.ExpType
 
@@ -100,4 +100,4 @@ def hook_reset_on_main_menu(
 ) -> None:
     global xp_tick_val
     xp_tick_val = 0
-    logging.info("Main Menu Started; Resetting XP scalars.")
+    logging.misc("Main Menu Started; Resetting XP scalars.")
