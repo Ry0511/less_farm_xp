@@ -2,7 +2,7 @@
 name = "Less Farm XP"
 version = "1.0"
 authors = [{ name = "-Ry" }]
-description = "Linearly scales XP gain from enemies based on number of enemies killed before save-quitting"
+description = "Linearly scales XP gain based on number of enemies killed before save-quitting. Does affect challenges."
 
 [tool.sdkmod]
 mod_type = "Standard"
